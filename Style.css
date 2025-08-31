@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@500&display=swap');
+
+body {
+  font-family: 'Playfair Display', serif;
+  background: linear-gradient(to right, #fff5f7, #fceabb);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.card {
+  background: #fff;
+  padding: 40px 50px;
+  border-radius: 25px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  max-width: 600px;
+  width: 90%;
+  border: 8px solid transparent;
+  border-image: linear-gradient(45deg, #d4af37, #f6d365, #d4af37);
+  border-image-slice: 1;
+  position: relative;
+  overflow: hidden;
+}
+.card::before,
+.card::after {
+  content: "🌸";
+  font-size: 40px;
+  position: absolute;
+  color: #d6336c;
+  opacity: 0.8;
+}
+
+.card::before {
+  top: 10px;
+  left: 20px;
+}
+
+.card::after {
+  bottom: 10px;
+  right: 20px;
+}
+
+h1 {
+  font-family: 'Great Vibes', cursive;
+  font-size: 42px;
+  color: #d4af37; /* golden */
+  margin: 10px 0;
+}
+
+h2 {
+  font-weight: normal;
+  color: #444;
+  margin: 10px 0;
+}
+
+h3 {
+  margin-top: 25px;
+  color: #d6336c;
+  text-decoration: underline;
+}
+
+p {
+  font-size: 16px;
+  color: #333;
+  line-height: 1.6;
+}
+
+ul {
+  text-align: left;
+  margin: 10px auto;
+  padding: 0 20px;
+  list-style: none;
+}
+
+ul li {
+  margin: 5px 0;
+  font-size: 15px;
+  color: #555;
+}
+
+ul li b {
+  color: #d6336c;
+}
+
+.footer {
+  margin-top: 30px;
+  font-style: italic;
+  font-size: 16px;
+  color: #1d2b64;
+}
